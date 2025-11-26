@@ -1,0 +1,6 @@
+@StrivoLabsApi_HostAddress = http://localhost:5279
+
+GET {{StrivoLabsApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
